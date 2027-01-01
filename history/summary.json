@@ -4,10 +4,10 @@
     "url": "https://society.thirdplacerotterdam.nl/",
     "icon": "https://icons.duckduckgo.com/ip3/society.thirdplacerotterdam.nl.ico",
     "slug": "site-home",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 426,
@@ -15,16 +15,18 @@
     "timeWeek": 335,
     "timeMonth": 376,
     "timeYear": 426,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2027-01-01": 1
+    }
   },
   {
     "name": "Zaalverhuur (/the-place)",
     "url": "https://society.thirdplacerotterdam.nl/the-place",
     "icon": "https://icons.duckduckgo.com/ip3/society.thirdplacerotterdam.nl.ico",
     "slug": "zaalverhuur-the-place",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
@@ -33,16 +35,18 @@
     "timeWeek": 419,
     "timeMonth": 507,
     "timeYear": 425,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2027-01-01": 0
+    }
   },
   {
     "name": "Offertepagina",
     "url": "https://society.thirdplacerotterdam.nl/verhuur/betalen/proef",
     "icon": "https://icons.duckduckgo.com/ip3/society.thirdplacerotterdam.nl.ico",
     "slug": "offertepagina",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
@@ -51,7 +55,9 @@
     "timeWeek": 83,
     "timeMonth": 122,
     "timeYear": 148,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2027-01-01": 0
+    }
   },
   {
     "name": "Betalingen (Stripe-webhook)",
@@ -59,11 +65,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/urhhdbjctoygohagdiqj.supabase.co.ico",
     "slug": "betalingen-stripe-webhook",
     "status": "up",
-    "uptime": "99.48%",
+    "uptime": "99.49%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.48%",
+    "uptimeYear": "99.49%",
     "time": 711,
     "timeDay": 285,
     "timeWeek": 332,
